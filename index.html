@@ -10,21 +10,24 @@
     <title>Recode data</title>
 </head>
 <body>
-
+<div class="container">
+   <div class="div d-flex justify-content-center align-items-center">
 <div class="row">
-    <div class="col-6">
-    <h6>Add a City</h6>
-  <input type="text" id="cityInput" placeholder="Enter city name" />
+   <div class="col-6">
+  
+     <h3>Add a City</h3>
+  <input  type="text" id="cityInput" placeholder="Enter city name" class="form-label" />
   <button onclick="addCity()">Submit</button>
 
-  <h6>City List</h6>
+  <h2>City List</h2>
   <select id="cityDropdown">
     <option disabled selected>Select a city</option>
   </select>
+   </div>
 
 </div>
 </div>
-
+</div>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
     <script src="app.js"></script>
 </body>
